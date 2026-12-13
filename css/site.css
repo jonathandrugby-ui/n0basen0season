@@ -184,3 +184,9 @@ a:hover{color:var(--link-hover)}
 .rc-att__squad{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:5px}
 .rc-att__squad span{aspect-ratio:1;border:2px solid var(--steel-700)}
 .rc-att__squad span.on{background:var(--accent);border-color:var(--accent)}
+/* Home: the rugby year */
+.season-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+@media(min-width:640px){.season-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1024px){.season-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.season-card{padding:24px;gap:10px}
+.season-card--now{border-color:var(--border-accent)}
