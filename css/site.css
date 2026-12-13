@@ -108,3 +108,76 @@ a:hover{color:var(--link-hover)}
 /* Part 2 "first 5 weeks" gallery: 2 across on phones, 3 from 768px. */
 .photo-grid-3{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 @media(min-width:768px){.photo-grid-3{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
+
+/* Part 1 results page (recap.html): the families report as a page. */
+.rc-stack{display:flex;flex-direction:column;gap:32px}
+.rc-gold{color:var(--text-accent)}
+.rc-accent{color:var(--text-accent)}
+.rc-primary{color:var(--text-primary)}
+.rc-source{margin:0;font-size:12px;line-height:1.5;color:var(--text-secondary)}
+.rc-split{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;align-items:center}
+@media(min-width:900px){.rc-split{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px}}
+.rc-grid-2{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+@media(min-width:768px){.rc-grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rc-align-start{align-items:start}
+.rc-card{padding:24px;gap:10px}
+.gl-card.rc-card:hover,.rc-weeks .gl-card:hover,.rc-steps .gl-card:hover{border-color:var(--border-subtle)}
+.rc-num{font-family:var(--font-display);font-size:28px;line-height:1;color:var(--text-accent)}
+.rc-list{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.rc-sessions{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;max-width:760px}
+.rc-sessions span{height:22px;background:var(--accent)}
+/* Four numbers */
+.rc-numbers{margin:0;display:grid;grid-template-columns:minmax(0,1fr);border-top:2px solid var(--border-strong)}
+.rc-numbers>div{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding:20px 0;border-bottom:2px solid var(--border-subtle)}
+@media(min-width:768px){.rc-numbers>div{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center}}
+.rc-numbers dd{margin:0;display:flex;flex-direction:column;gap:4px}
+.rc-big{font-family:var(--font-display);font-size:clamp(48px,7vw,80px);line-height:.95;color:var(--text-accent);text-transform:uppercase}
+.rc-numbers--4{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px;border-top-color:var(--border-subtle)}
+@media(min-width:900px){.rc-numbers--4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.rc-numbers--4>div{grid-template-columns:minmax(0,1fr)!important;align-items:start}
+.rc-mid{font-family:var(--font-display);font-size:clamp(32px,4vw,44px);line-height:1;color:var(--text-primary);text-transform:uppercase}
+.rc-hero-num{margin:0;font-family:var(--font-display);font-size:clamp(96px,16vw,200px);line-height:.85;color:var(--text-accent);text-transform:uppercase}
+.rc-hero-num span{display:inline-block;font-size:.32em;line-height:1;color:var(--text-primary);vertical-align:top;margin-top:.2em}
+.rc-highlight{background:var(--accent);color:var(--text-on-accent);padding:0 .15em}
+/* Attendance squares */
+.rc-att{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.rc-att__row{display:grid;grid-template-columns:repeat(10,minmax(0,1fr)) 32px;gap:5px;align-items:center}
+.rc-att__row span{height:18px;border:2px solid var(--steel-700)}
+.rc-att__row span.on{background:var(--accent);border-color:var(--accent)}
+.rc-att__row b{font-family:var(--font-display);font-weight:400;font-size:20px;color:var(--text-primary);text-align:right}
+/* Week and step cards */
+.rc-weeks,.rc-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.rc-weeks .gl-card,.rc-steps .gl-card{padding:24px;gap:10px}
+.rc-test{border-color:var(--border-accent)!important}
+.rc-gloss{margin:0;display:flex;flex-wrap:wrap;gap:12px 32px}
+.rc-gloss>div{display:flex;gap:8px;align-items:baseline}.rc-gloss dd{margin:0}
+/* Tables */
+.rc-table td.rc-w5{color:var(--text-accent);font-weight:var(--weight-semibold)}
+.rc-table tbody th{color:var(--text-primary);font-family:var(--font-body);font-size:var(--text-body);font-weight:var(--weight-regular);letter-spacing:0;text-transform:none;white-space:normal;width:auto}
+.rc-table tr.rc-group th{font-family:var(--font-label);font-size:var(--text-label);font-weight:var(--weight-bold);letter-spacing:var(--tracking-label);text-transform:uppercase;color:var(--text-accent);padding-top:24px}
+.rc-table td{white-space:nowrap}
+.rc-sub{display:block;font-size:var(--text-small);color:var(--text-secondary)}
+.rc-hw td{white-space:normal}
+.rc-hw tbody th{font-family:var(--font-display);font-size:24px;color:var(--text-accent);width:48px}
+/* Skill bars */
+.rc-legend{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+.rc-key{display:inline-block;width:14px;height:8px;margin-right:6px;vertical-align:middle}
+.rc-key--w1{background:var(--steel-500)}.rc-key--w5{background:var(--accent)}
+.rc-bars{display:flex;flex-direction:column;gap:20px}
+.rc-bar__label{display:flex;align-items:baseline;gap:12px;margin-bottom:8px}
+.rc-bar__label .t-body{flex:1}
+.rc-bar__val{font-family:var(--font-display);font-size:32px;line-height:1;color:var(--text-accent)}
+.rc-bar__track{position:relative;height:22px;background:var(--charcoal-800)}
+.rc-bar__w1,.rc-bar__w5{position:absolute;left:0}
+.rc-bar__w1{top:0;height:6px;background:var(--steel-500)}
+.rc-bar__w5{bottom:0;height:12px;background:var(--accent)}
+/* Ranked lists and survey bars */
+.rc-rank{list-style:none;margin:0;padding:0}
+.rc-rank li{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 0;border-bottom:2px solid var(--border-subtle)}
+.rc-rank__v{font-family:var(--font-display);font-size:28px;line-height:1;color:var(--text-accent)}
+.rc-survey{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.rc-survey li{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) 52px;gap:12px;align-items:center}
+.rc-survey__track{height:12px;background:var(--charcoal-800)}.gl-band .rc-survey__track,.gl-band .rc-bar__track{background:var(--charcoal-700)}
+.rc-survey__track span{display:block;height:100%;background:var(--accent)}
+.rc-photos-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+@media(min-width:768px){.rc-photos-3{gap:16px}}
