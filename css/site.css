@@ -190,3 +190,6 @@ a:hover{color:var(--link-hover)}
 @media(min-width:1024px){.season-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .season-card{padding:24px;gap:10px}
 .season-card--now{border-color:var(--border-accent)}
+/* Keep desktop nav links on one line; the extra Home link only shows when there is room. */
+.gl-nav__links .gl-nav__link{white-space:nowrap}
+@media(max-width:1319px){.gl-nav__links .nav-wide-only{display:none}}

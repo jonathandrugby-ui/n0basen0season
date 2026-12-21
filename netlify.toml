@@ -1,5 +1,18 @@
 # The old netlify.app address (http and https) moves permanently to the custom domain.
 # Netlify already sends http and www on strong-courageous.co.za to https://strong-courageous.co.za.
+# Part 2 (8 Dec to 9 Jan) did not run. Send old links to Home.
+[[redirects]]
+  from = "/part-2"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/part-2.html"
+  to = "/"
+  status = 302
+  force = true
+
 [[redirects]]
   from = "https://n0basen0season.netlify.app/*"
   to = "https://strong-courageous.co.za/:splat"
