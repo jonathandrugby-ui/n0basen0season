@@ -181,7 +181,7 @@ a:hover{color:var(--link-hover)}
 .rc-survey__track span{display:block;height:100%;background:var(--accent)}
 .rc-photos-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 @media(min-width:768px){.rc-photos-3{gap:16px}}
-.rc-att__squad{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:5px}
+.rc-att__squad{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:5px}
 .rc-att__squad span{aspect-ratio:1;border:2px solid var(--steel-700)}
 .rc-att__squad span.on{background:var(--accent);border-color:var(--accent)}
 /* Home: the rugby year */
